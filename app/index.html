@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder 2026 — Real deals, honestly checked</title>
+<meta name="description" content="37 real Black Friday and Cyber Monday deals checked on 27 November 2026, with an honest verdict on each one. Search and filter by category, store and discount.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f2b705'/%3E%3Ctext x='16' y='23' font-size='19' text-anchor='middle' font-family='sans-serif' font-weight='bold' fill='%2314100c'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="kicker">BLACK FRIDAY 2026 · LIVE NOW</p>
+  <h1>The Deal Finder<br>that tells the truth.</h1>
+  <p class="lede">37 real Black Friday &amp; Cyber Monday deals, each checked by our agent on Black Friday itself — sale price, usual price, store link, check time, and an honest verdict on whether it is really a deal. No inflated “was” prices. No fake discounts.</p>
+  <dl class="stats">
+    <div><dt>Deals checked</dt><dd id="stat-deals">37</dd></div>
+    <div><dt>Stores</dt><dd id="stat-stores">7</dd></div>
+    <div><dt>Categories</dt><dd id="stat-cats">9</dd></div>
+    <div><dt>Real deals</dt><dd id="stat-real">–</dd></div>
+  </dl>
+  <p class="checked" id="checked-line">All prices checked 27 Nov 2026, 22:00 WIB</p>
+</header>
+
+<main>
+  <section class="picks-wrap" aria-labelledby="picks-title">
+    <h2 id="picks-title">Top 5 picks — biggest verified savings</h2>
+    <ol class="picks" id="picks"></ol>
+    <p class="compare"><strong>Same product, two stores:</strong> AirPods Pro 3 are $149 at Amazon vs $149.99 at Target and Best Buy — Amazon wins by 99¢. The Switch 2 Mario Kart bundle is $499 at Amazon vs $499.99 at GameStop. Always check the cheaper store first.</p>
+  </section>
+
+  <section class="finder" aria-label="Find a deal">
+    <div class="controls">
+      <label class="search-label">Search
+        <input id="search" type="search" placeholder="Try “AirPods”, “LEGO”, “TV”… " autocomplete="off">
+      </label>
+      <label>Category
+        <select id="filter-category"><option value="all">All categories</option></select>
+      </label>
+      <label>Store
+        <select id="filter-store"><option value="all">All stores</option></select>
+      </label>
+      <label>Discount
+        <select id="filter-discount">
+          <option value="all">Any discount</option>
+          <option value="50">50% off or more</option>
+          <option value="40">40–49% off</option>
+          <option value="25">25–39% off</option>
+          <option value="0">Under 25% off</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort">
+          <option value="discount">Biggest discount</option>
+          <option value="save">Biggest saving ($)</option>
+          <option value="price-asc">Lowest price</option>
+          <option value="price-desc">Highest price</option>
+        </select>
+      </label>
+      <button id="reset" type="button">Reset</button>
+    </div>
+    <p class="count" id="count" aria-live="polite">37 deals</p>
+    <div class="grid" id="grid"></div>
+    <p class="empty" id="empty" hidden>No deals match that search. Try clearing a filter — or search for “TV”, “LEGO” or “vacuum”.</p>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <h2 id="how-title">How to read a verdict</h2>
+    <ul class="verdict-key">
+      <li><span class="badge verdict-real">REAL DEAL</span> A genuine low: 40%+ off, or a verified all-time low price.</li>
+      <li><span class="badge verdict-solid">SOLID DEAL</span> A real saving (about 20–39% off) on something that rarely drops.</li>
+      <li><span class="badge verdict-weak">WEAK — CHECK IT</span> A small cut, a “comparable value” instead of a real was-price, or a price that bounces up and down all season.</li>
+    </ul>
+    <p>Every discount on this page is computed from the two prices shown, so the maths always adds up. Every price was read on 27 November 2026 from a deal roundup or retailer announcement naming the store — the source is printed on each card. Prices can change or sell out; the store’s checkout price is the final word.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Black Friday Deal Finder — built for the make.fun Black Friday deal finder bounty. Black Friday 27 Nov – Cyber Monday 30 Nov 2026. Deals are the stores’ own prices as checked on 27 Nov 2026; this site is not affiliated with Amazon, Best Buy, Walmart, Target, Costco, GameStop or PlayStation.</p>
+</footer>
+<script type="module" src="./app.js"></script>
+</body>
+</html>
